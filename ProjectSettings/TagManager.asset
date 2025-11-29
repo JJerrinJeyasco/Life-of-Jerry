@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: 1 sky
+    uniqueID: 1459517221
+    locked: 0
+  - name: 2 cloud
+    uniqueID: 1908156597
+    locked: 0
+  - name: 3 mountains
+    uniqueID: 3079072661
+    locked: 0
+  - name: 4 trees
+    uniqueID: 2993010041
+    locked: 0
+  - name: ground
+    uniqueID: 1714588953
+    locked: 0
+  - name: jerry
+    uniqueID: 229314855
+    locked: 0
+  - name: solid ground
+    uniqueID: 3015726021
+    locked: 0
